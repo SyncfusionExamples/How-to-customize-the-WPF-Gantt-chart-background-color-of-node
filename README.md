@@ -1,6 +1,6 @@
 # How to customize the background color of the task node in each row of Gantt WPF
 
-This article explains how to customize the background color of the task node of each row in Syncfusion WPF Gantt control, as shown in the following image.
+This article explains how to customize the background color of the task node of each row in [WPF Gantt control](https://www.syncfusion.com/wpf-controls/gantt), as shown in the following image.
  
  ![](Output.png)
  
@@ -133,7 +133,9 @@ KB article - [How to customize the background color of the task node in each row
 
 ## See also
 
-[How to add custom tooltip to Gantt](https://help.syncfusion.com/wpf/gantt/customtooltip)
+[Explore WPF Gantt Chart](https://www.syncfusion.com/wpf-controls/gantt)
+
+[How to add custom tooltip to Gantt](https://help.syncfusion.com/wpf/gantt/custom-tooltip)
  
 [How to define your own schedule for Gantt to track the progress of projects](https://help.syncfusion.com/wpf/gantt/custom-schedule)
  
